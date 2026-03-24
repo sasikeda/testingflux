@@ -9,7 +9,7 @@ terraform {
 
 resource "null_resource" "hello" {
   triggers = {
-    message = "Updated message to test reconciliation"
+    message = "Updated message to test manual"
   }
 }
 
