@@ -9,7 +9,7 @@ terraform {
 
 resource "null_resource" "hello" {
   triggers = {
-    message = "Hello from tf-controller on OpenShift"
+    message = "Updated message to test reconciliation"
   }
 }
 
